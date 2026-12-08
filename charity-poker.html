@@ -1,0 +1,105 @@
+---
+layout: default
+permalink: /charity-poker/
+title: "Charity Texas Hold’em Tournament · South Dublin Round Table"
+description: "Play Texas Hold’em for the Cat and Dog Protection Association of Ireland on Saturday 13 February 2027 at 7pm in Eblana House, Dún Laoghaire. Open to the public. Tickets €35."
+image: "https://www.southdublinroundtable.ie/assets/img/events/charity-poker-cards.jpg"
+ticket_url: "https://www.tickettailor.com/events/southdublinroundtable/2574130"
+---
+<div class="bg-parchment ink-green">
+  <header class="bg-forest paper">
+    <div class="max-width-4 mx-auto px3 py2">
+      <a class="flex width-fit items-center gap-small inherit-color text-decoration-none bold" href="{{ '/' | relative_url }}">
+        <img src="{{ '/assets/img/icons/favicon-96x96.png' | relative_url }}" alt="" width="34" height="34">
+        <span>South Dublin Round Table 1256 Presents</span>
+      </a>
+    </div>
+  </header>
+
+  <div class="max-width-4 mx-auto px3 py-fluid grid-feature items-center gap-fluid">
+    <div>
+      <h1 class="font-playfair type-display mt0 mb3">
+        Charity Texas Hold’em
+        <span class="block font-sans caps ink-rust h3 mt2">Tournament</span>
+      </h1>
+      <p class="type-lead mt0 mb3">In aid of the Cat and Dog Protection Association of Ireland (CDPA)</p>
+      <a class="btn bg-forest paper px2 py2 rounded" href="#booking">Get your tickets</a>
+    </div>
+    <img src="{{ '/assets/img/events/charity-poker-cards.jpg' | relative_url }}" class="block col-12 height-auto" width="1536" height="1024" alt="A tabby cat and an Irish terrier on a pair of aces beside a stack of poker chips.">
+  </div>
+
+  <div id="when-and-where" class="bg-forest paper center px3 py3">
+    <p class="font-playfair type-subhead bold m0"><time datetime="2027-02-13T19:00:00+00:00">Saturday 13 February 2027 · 7pm</time></p>
+    <p class="type-lead mt1 mb0">Eblana House, Dún Laoghaire</p>
+  </div>
+
+  <div class="max-width-4 mx-auto px3">
+    <section class="grid-three items-center py3" id="tickets" aria-labelledby="ticket-heading">
+      <div>
+        <h2 class="caps ink-rust h5 mt0 mb2" id="ticket-heading">Tickets</h2>
+        <p class="mt0 mb3"><strong class="font-playfair type-price">€35</strong> per person</p>
+        <p class="type-lead m0">Includes €25 in chips, a pint of beer, pizza, and snacks.</p>
+      </div>
+      <img src="{{ '/assets/img/events/charity-poker-table.jpg' | relative_url }}" class="block col-12 height-auto max-width-256 mx-auto" width="256" height="171" alt="A player holds two aces over a table with chips, community cards, a slice of pizza, a pint, and crisps.">
+      <div class="span-full-narrow">
+        <h2 class="caps ink-rust h5 mt0 mb2">Cash prizes</h2>
+        <dl class="m0">
+          {% assign prizes = '1st place|€150,2nd place|€75,3rd place|€40' | split: ',' %}
+          {% for prize in prizes %}
+            {% assign pair = prize | split: '|' %}
+            <div class="flex items-center justify-between py1{% unless forloop.last %} border-bottom-gold{% endunless %}">
+              <dt>{{ pair[0] }}</dt><dd class="m0 font-playfair type-prize bold">{{ pair[1] }}</dd>
+            </div>
+          {% endfor %}
+        </dl>
+      </div>
+    </section>
+
+    <section id="booking" aria-labelledby="booking-heading" class="flex flex-wrap items-center justify-between gap-small border-top-gold py3">
+      <div>
+        <h2 id="booking-heading" class="font-playfair type-subhead mt0 mb1">Get your tickets</h2>
+        <p class="m0">Open to the public</p>
+      </div>
+      <a class="btn bg-forest paper px2 py2 rounded" href="{{ page.ticket_url | escape }}">Book on Ticket Tailor</a>
+    </section>
+
+    <section id="schedule" class="border-top-gold py3" aria-labelledby="schedule-heading">
+      <h2 id="schedule-heading" class="font-playfair type-subhead mt0 mb2">Evening schedule</h2>
+      <table class="left-align" aria-labelledby="schedule-heading">
+        <tbody>
+          <tr><th scope="row" class="align-top pr3 py1 nowrap"><time datetime="19:00">7:00pm</time></th><td class="py1">Arrive at Eblana House.</td></tr>
+          <tr><th scope="row" class="align-top pr3 py1 nowrap"><time datetime="19:15">7:15pm</time></th><td class="py1">Collect your chips, grab a pint, and help yourself to pizza and snacks.</td></tr>
+          <tr><th scope="row" class="align-top pr3 py1 nowrap"><time datetime="19:30">7:30pm</time></th><td class="py1">Play begins.</td></tr>
+          <tr><th scope="row" class="align-top pr3 py1 nowrap"><time datetime="21:00">9:00pm</time></th><td class="py1">Take a 15-minute break while we raffle off prizes.</td></tr>
+          <tr><th scope="row" class="align-top pr3 py1 nowrap"><time datetime="21:15">9:15pm</time></th><td class="py1">Play resumes.</td></tr>
+          <tr><th scope="row" class="align-top pr3 py1 nowrap"><time datetime="22:45">10:45pm</time></th><td class="py1">Take a second 15-minute break.</td></tr>
+          <tr><th scope="row" class="align-top pr3 py1 nowrap"><time datetime="23:30">11:30pm</time></th><td class="py1">Approximate finish. We’ll announce the winners.</td></tr>
+        </tbody>
+      </table>
+    </section>
+
+    <section class="grid-logo items-center border-top-gold py3" aria-labelledby="charity-heading">
+      <img src="{{ '/assets/img/logos/cdpa.webp' | relative_url }}" class="block col-12 height-auto blend-multiply" width="56" height="47" alt="CDPA logo" loading="lazy">
+      <div>
+        <h2 id="charity-heading" class="font-playfair type-subhead mt0 mb2">About the charity</h2>
+        <p class="type-lead mt0 mb2"><a class="ink-rust bold" href="https://www.cdpa.ie/about-us">CDPA</a> is a registered Irish charity that never gives up on any animal: volunteers care for cats and dogs in foster homes and private kennels, for as long as needed, until suitable homes are found.</p>
+        <p class="bold mt0 mb2">All proceeds go to CDPA after event expenses are covered.</p>
+        <p class="h5 m0">Registered Charity Number (RCN) 20018627</p>
+      </div>
+    </section>
+
+    <section class="grid-logo items-center border-top-gold py3" aria-labelledby="organiser-heading">
+      <img src="{{ '/assets/img/logos/round-table-1256-logo-irish-colors-final.png' | relative_url }}" class="block col-12 height-auto" width="56" height="68" alt="South Dublin Round Table crest" loading="lazy">
+      <div>
+        <h2 id="organiser-heading" class="font-playfair type-subhead mt0 mb2">About South Dublin Round Table</h2>
+        <p class="type-lead mt0 mb2">Round Table is an organization for men under the age of 45, dedicated to building lasting friendships and making a positive impact in our communities.</p>
+        <a class="ink-rust bold" href="{{ '/' | relative_url }}">Learn more about South Dublin Round Table</a>
+      </div>
+    </section>
+
+    <div class="center py3 border-top-gold">
+      <a class="inherit-color bold" href="{{ '/assets/downloads/charity-poker-poster.pdf' | relative_url }}" download>Download the event poster (PDF)</a>
+    </div>
+  </div>
+</div>
+{% include section-footer.html %}
