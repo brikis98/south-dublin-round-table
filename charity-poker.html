@@ -23,7 +23,7 @@ ticket_url: "https://www.tickettailor.com/events/southdublinroundtable/2574130"
         <span class="block font-sans caps ink-rust h3 mt2">Tournament</span>
       </h1>
       <p class="type-lead mt0 mb3">In aid of the Cat and Dog Protection Association of Ireland (CDPA)</p>
-      <a class="btn bg-forest paper px2 py2 rounded" href="#booking">Get your tickets</a>
+      <a class="btn bg-forest paper px2 py2 rounded brighten focus-ring" href="{{ page.ticket_url | escape }}">Get your tickets</a>
     </div>
     <img src="{{ '/assets/img/events/charity-poker-cards.jpg' | relative_url }}" class="block col-12 height-auto" width="1536" height="1024" alt="A tabby cat and an Irish terrier on a pair of aces beside a stack of poker chips.">
   </div>
@@ -55,15 +55,24 @@ ticket_url: "https://www.tickettailor.com/events/southdublinroundtable/2574130"
       </div>
     </section>
 
-    <section id="booking" aria-labelledby="booking-heading" class="flex flex-wrap items-center justify-between gap-small border-top-gold py3">
-      <div>
-        <h2 id="booking-heading" class="font-playfair type-subhead mt0 mb1">Get your tickets</h2>
-        <p class="m0">Open to the public</p>
-      </div>
-      <a class="btn bg-forest paper px2 py2 rounded" href="{{ page.ticket_url | escape }}">Book on Ticket Tailor</a>
-    </section>
+  </div>
 
-    <section id="schedule" class="border-top-gold py3" aria-labelledby="schedule-heading">
+  <section id="booking" aria-labelledby="booking-heading" class="bg-forest paper center px3 py-generous">
+    <div class="honey h3 mb1 flex justify-center gap-small" aria-hidden="true">
+      <span>♠︎</span><span>♥︎</span><span>♦︎</span><span>♣︎</span>
+    </div>
+    <h2 id="booking-heading" class="font-playfair type-large mt0 mb2">Get your tickets</h2>
+    <p class="type-lead mt0 mb3"><strong>€35 per person</strong> · Open to the public</p>
+    <a class="btn inline-flex items-center justify-center gap-small min-height-64 px-responsive type-action rounded border-box wide-narrow brighten focus-ring bg-honey ink-green" href="{{ page.ticket_url | escape }}">
+      Book on Ticket Tailor
+      <svg aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+        <path d="M2 12h19m-8-8 8 8-8 8"/>
+      </svg>
+    </a>
+  </section>
+
+  <div class="max-width-4 mx-auto px3">
+    <section id="schedule" class="py3" aria-labelledby="schedule-heading">
       <h2 id="schedule-heading" class="font-playfair type-subhead mt0 mb2">Evening schedule</h2>
       <table class="left-align" aria-labelledby="schedule-heading">
         <tbody>

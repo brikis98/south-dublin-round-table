@@ -222,3 +222,52 @@ h2 {
     grid-template-columns: minmax(0, 1fr) minmax(0, 1.12fr) minmax(0, .9fr);
   }
 }
+
+.bg-honey {
+  background: #ffcf66;
+}
+
+.honey {
+  color: #ffcf66;
+}
+
+.type-large {
+  font-size: clamp(2rem, 4vw, 3rem);
+  line-height: 1.12;
+}
+
+.type-action {
+  font-size: clamp(1rem, 1.65vw, 1.25rem);
+  line-height: 1.35;
+}
+
+.px-responsive {
+  padding-inline: clamp(.75rem, 3vw, 2rem);
+}
+
+.py-generous {
+  padding-block: clamp(2rem, 4vw, 3rem);
+}
+
+.inline-flex {
+  display: inline-flex;
+}
+
+.min-height-64 {
+  min-height: 4rem;
+}
+
+.focus-ring:focus-visible {
+  outline: 3px solid currentColor;
+  outline-offset: -6px;
+}
+
+.brighten:hover {
+  filter: brightness(1.12);
+}
+
+@media (max-width: 32em) {
+  .wide-narrow {
+    width: 100%;
+  }
+}
