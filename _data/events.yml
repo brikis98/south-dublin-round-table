@@ -1,3 +1,11 @@
+- name: Recharter Event
+  image: recharter.jpg
+  link: "https://www.instagram.com/p/DZSY3hOoh_W/"
+
+- name: Go Karting
+  image: go-karting.jpg
+  link: "https://www.instagram.com/reel/DdO34RjMhfY/"
+
 - name: Axe throwing
   image: event-1.jpg
   link: "https://www.instagram.com/p/DTdnMyYiHPv/?hl=en&img_index=1"

@@ -271,3 +271,50 @@ h2 {
     width: 100%;
   }
 }
+
+.max-width-288 {
+  max-width: 18rem;
+}
+
+.grid-flanked {
+  display: grid;
+  grid-template-columns: 11rem 1fr auto;
+  gap: 2rem;
+}
+
+@media (max-width: 60em) {
+  .grid-flanked {
+    grid-template-columns: 8rem 1fr auto;
+    gap: 1rem;
+  }
+
+  .block-narrow {
+    display: block;
+  }
+
+  .hide-narrow {
+    display: none;
+  }
+}
+
+@media (max-width: 44em) {
+  .grid-flanked {
+    grid-template-columns: 32% 1fr;
+  }
+
+  .p2-small {
+    padding: 1rem;
+  }
+
+  .h5-small {
+    font-size: .875rem;
+  }
+
+  .span-full-small {
+    grid-column: 1 / -1;
+  }
+
+  .px-small-narrow {
+    padding-inline: 1.5rem;
+  }
+}

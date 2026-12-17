@@ -1,13 +1,25 @@
 <section class="py4 bg-tan" id="events">
-  <div class="max-width-4 mx-auto p4">
+  <div class="max-width-4 mx-auto p4 px-small-narrow">
     <h2 class="mt0 mb2 dark-blue font-playfair">Recent Events</h2>
     <p>
       See the photos from all our events on <a href="{{ site.instagram_url }}" target="_blank">Instagram</a> and
       <a href="{{ site.facebook_url }}" target="_blank">Facebook</a>.
     </p>
     <div class="flex flex-wrap mxn2">
+      <div class="col-12 sm-col lg-col-8 border-box px2 flex mb2">
+        <a class="flex flex-column items-center justify-center col-12 bg-forest paper rounded shadow text-decoration-none center p2 focus-ring" href="{{ '/charity-poker/' | relative_url }}">
+          <span class="honey caps bold h6"><span aria-hidden="true">♠︎ &nbsp;</span> Upcoming event <span aria-hidden="true">&nbsp; ♠︎</span></span>
+          <h3 class="font-playfair type-subhead mt1 mb2">Charity Texas Hold’em</h3>
+          <img src="{{ '/assets/img/events/charity-poker-table.jpg' | relative_url }}" class="block col-12 height-auto max-width-288 circle" width="1100" height="733" alt="Poker chips, a pint and pizza" loading="lazy">
+          <p class="my2 line-height-4">
+            <time class="bold" datetime="2027-02-13T19:00:00+00:00">Sat 13 February 2027 · 7pm</time><br>
+            Eblana House, Dún Laoghaire
+          </p>
+          <span class="btn bg-honey ink-green rounded p2 brighten">Event details &amp; tickets &nbsp; →</span>
+        </a>
+      </div>
       {% for event in site.data.events %}
-        <div class="sm-col sm-col-4 px2 flex mb2">
+        <div class="sm-col sm-col-6 lg-col-4 px2 flex mb2">
           <a href="{{ event.link }}" target="_blank" class="flex flex-column height-full block bg-white rounded shadow text-decoration-none">
             <img src="/assets/img/events/{{ event.image }}" alt="{{ event.name }}" class="fit height-440 object-cover block" loading="lazy">
             <p class="my0 py1 center dark-blue">{{ event.name }}</p>
